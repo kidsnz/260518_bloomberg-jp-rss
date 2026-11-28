@@ -5,8 +5,14 @@
     <link>https://newsdig.tbs.co.jp/list/withbloomberg/news/bloomberg</link>
     <description>TBS NEWS DIG「TBS CROSS DIG with Bloomberg」で配信中のブルームバーグ日本語版記事の見出し（非公式フィード）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 02:54:29 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:14:56 +0900</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>世界の燃料価格が急落、中銀にひとまず朗報－2027年に再上昇の火種も</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3119544?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3119544?display=1</guid>
+      <pubDate>Sat, 28 Nov 2026 23:36:45 +0900</pubDate>
+    </item>
     <item>
       <title>イタリア首相、ゼレンスキー氏に怒り－リビア沖攻撃の事前通告なしで</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3119496?display=1</link>
@@ -26,7 +32,7 @@
       <pubDate>Sat, 28 Nov 2026 12:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>国民党の蔣氏､台北市長選で民進党の沈氏をリード-統一地方選開票進む</title>
+      <title>台湾与党・民進党、台北市長選で敗北認める－主要都市では勢力拡大</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3119268?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3119268?display=1</guid>
       <pubDate>Sat, 28 Nov 2026 10:59:37 +0900</pubDate>
@@ -300,12 +306,6 @@
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3115567?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3115567?display=1</guid>
       <pubDate>Fri, 27 Nov 2026 08:31:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>キオクシアHD株に底入れの兆し-日経平均で最割安､還元期待も追い風に</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3115572?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3115572?display=1</guid>
-      <pubDate>Fri, 27 Nov 2026 07:32:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
