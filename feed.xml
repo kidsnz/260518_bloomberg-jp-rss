@@ -5,8 +5,50 @@
     <link>https://newsdig.tbs.co.jp/list/withbloomberg/news/bloomberg</link>
     <description>TBS NEWS DIG「TBS CROSS DIG with Bloomberg」で配信中のブルームバーグ日本語版記事の見出し（非公式フィード）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 02:23:29 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:30:49 +0900</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>エヌビディア株の無期限先物が上昇、「犯罪の証拠ない」と米司法長官</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3137931?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3137931?display=1</guid>
+      <pubDate>Mon, 07 Dec 2026 07:22:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>親イランのフーシ派、サウジ首都の高層ビルを攻撃－報復の応酬続く</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3137932?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3137932?display=1</guid>
+      <pubDate>Mon, 07 Dec 2026 06:35:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>米F16戦闘機墜落は別の米軍機の誤射が原因-イランによる撃墜ではなく</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3137919?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3137919?display=1</guid>
+      <pubDate>Mon, 07 Dec 2026 06:16:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>米国家安全保障局、AI活用の暗号研究に広範な規制検討－ロイター通信</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3137920?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3137920?display=1</guid>
+      <pubDate>Mon, 07 Dec 2026 05:51:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>アイゼンコット氏、イスラエル新政権樹立へ－ネタニヤフ氏退陣も</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3137908?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3137908?display=1</guid>
+      <pubDate>Mon, 07 Dec 2026 04:33:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>エヌビディアとフアンCEOに犯罪の証拠なし－米司法長官、中国への半導体流出を捜査</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3137909?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3137909?display=1</guid>
+      <pubDate>Mon, 07 Dec 2026 03:57:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>ビットコイン下げ止まり－OpenAIなど、暗号技術の脆弱性は差し迫った脅威でないと説明</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3137902?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3137902?display=1</guid>
+      <pubDate>Mon, 07 Dec 2026 02:43:04 +0900</pubDate>
+    </item>
     <item>
       <title>トランプ大統領、FRBに｢大幅利下げ｣要求－利上げ予想される会合控え</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3137896?display=1</link>
@@ -20,13 +62,19 @@
       <pubDate>Mon, 07 Dec 2026 01:27:39 +0900</pubDate>
     </item>
     <item>
+      <title>ドル高でも新興国通貨に強気、大手運用会社の認識に変化－耐性向上</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3137901?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3137901?display=1</guid>
+      <pubDate>Mon, 07 Dec 2026 01:13:00 +0900</pubDate>
+    </item>
+    <item>
       <title>ビットコイン、12億ドル相当が休眠ウォレットから移動－AIの暗号解読リスクを警戒</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3137882?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3137882?display=1</guid>
       <pubDate>Mon, 07 Dec 2026 00:50:21 +0900</pubDate>
     </item>
     <item>
-      <title>米上院民主党のシューマー議員、2028年の改選に不出馬へ－6日に発表</title>
+      <title>シューマー米上院議員、2028年に政界引退へ－政権との対決姿勢鮮明に</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3137870?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3137870?display=1</guid>
       <pubDate>Sun, 06 Dec 2026 22:25:29 +0900</pubDate>
@@ -258,54 +306,6 @@
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3135627?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3135627?display=1</guid>
       <pubDate>Fri, 04 Dec 2026 15:38:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>TSMC株から海外投資家の資金流出加速－エヌビディアのフアン氏巡るスキャンダルも一因</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3134697?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3134697?display=1</guid>
-      <pubDate>Fri, 04 Dec 2026 13:59:21 +0900</pubDate>
-    </item>
-    <item>
-      <title>AIコーディングのコグニション、12.5兆円と評価－最新の資金ラウンド</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3134698?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3134698?display=1</guid>
-      <pubDate>Fri, 04 Dec 2026 13:56:01 +0900</pubDate>
-    </item>
-    <item>
-      <title>ソフトバンクG株が下落転換、一時15%高から急失速－米OpenAI報道で</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3134427?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3134427?display=1</guid>
-      <pubDate>Fri, 04 Dec 2026 12:51:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>円に一段安リスク、米雇用統計が焦点－日米財務相は対応踏み込まず</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3134430?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3134430?display=1</guid>
-      <pubDate>Fri, 04 Dec 2026 12:46:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>エヌビディアのフアンCEOが不倫関係巡り新証言、国家安全保障上の死角露呈</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3134433?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3134433?display=1</guid>
-      <pubDate>Fri, 04 Dec 2026 12:10:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>OpenAIが売上高増に苦戦、社内目標を約20%下回る－WSJ報道</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3134108?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3134108?display=1</guid>
-      <pubDate>Fri, 04 Dec 2026 11:57:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>GEベルノバ、2027年末までの受注残40.2兆円に拡大へ－AIで需要増、ソフトバンクG案件も進展</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3134116?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3134116?display=1</guid>
-      <pubDate>Fri, 04 Dec 2026 11:45:39 +0900</pubDate>
-    </item>
-    <item>
-      <title>金利上昇が呼び覚ます家計マネー、個人向け国債が資産運用の入り口に</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3134428?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3134428?display=1</guid>
-      <pubDate>Fri, 04 Dec 2026 11:40:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
