@@ -5,8 +5,32 @@
     <link>https://newsdig.tbs.co.jp/list/withbloomberg/news/bloomberg</link>
     <description>TBS NEWS DIG「TBS CROSS DIG with Bloomberg」で配信中のブルームバーグ日本語版記事の見出し（非公式フィード）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 03:47:35 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:38:45 +0900</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>トランプ米大統領、米中共通のAI安全規制導入に懐疑的な見方を表明</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3165935?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3165935?display=1</guid>
+      <pubDate>Fri, 18 Dec 2026 07:03:15 +0900</pubDate>
+    </item>
+    <item>
+      <title>ブラックストーン、スポーツ投資に本腰－AIで代替できない価値に着目</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3165905?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3165905?display=1</guid>
+      <pubDate>Fri, 18 Dec 2026 03:52:13 +0900</pubDate>
+    </item>
+    <item>
+      <title>ロシア、ウクライナでの核兵器使用巡り意識調査－大統領府が指示</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3165906?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3165906?display=1</guid>
+      <pubDate>Fri, 18 Dec 2026 03:51:08 +0900</pubDate>
+    </item>
+    <item>
+      <title>米国の人口増加率、過去最低を更新－トランプ政権の移民制限が響く</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3165907?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3165907?display=1</guid>
+      <pubDate>Fri, 18 Dec 2026 03:09:32 +0900</pubDate>
+    </item>
     <item>
       <title>ラトニック長官、AI半導体の対中流出巡る批判に猛反論－上院公聴会</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3165897?display=1</link>
@@ -20,7 +44,7 @@
       <pubDate>Fri, 18 Dec 2026 01:51:12 +0900</pubDate>
     </item>
     <item>
-      <title>米下院、圧倒的多数でトランプ氏の拒否権覆す－最新エプスタイン法案</title>
+      <title>米議会、エプスタイン法案でトランプ氏の拒否権覆す－共和党も造反</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3165877?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3165877?display=1</guid>
       <pubDate>Fri, 18 Dec 2026 01:22:21 +0900</pubDate>
@@ -282,30 +306,6 @@
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3162366?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3162366?display=1</guid>
       <pubDate>Wed, 16 Dec 2026 16:18:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>11月訪日客3%増の362万人､韓国累計1000万人超－通年は前年割れの公算</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3162072?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3162072?display=1</guid>
-      <pubDate>Wed, 16 Dec 2026 16:15:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>ニデック、上場廃止回避へ2つの壁-監査法人の意見取得と収益要件達成</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3162074?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3162074?display=1</guid>
-      <pubDate>Wed, 16 Dec 2026 15:45:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>野村HD、3Qホールセール収益は前年｢やや下回る｣－顧客が慎重姿勢</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3162075?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3162075?display=1</guid>
-      <pubDate>Wed, 16 Dec 2026 15:44:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>ゆうちょ銀の限度額撤廃､金融仲介機能が低下する恐れ-地銀協会長</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3162076?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3162076?display=1</guid>
-      <pubDate>Wed, 16 Dec 2026 15:19:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
