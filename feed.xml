@@ -5,8 +5,26 @@
     <link>https://newsdig.tbs.co.jp/list/withbloomberg/news/bloomberg</link>
     <description>TBS NEWS DIG「TBS CROSS DIG with Bloomberg」で配信中のブルームバーグ日本語版記事の見出し（非公式フィード）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 07:58:12 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:55:56 +0900</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>トランプ氏、世界の半導体生産の中心は中国と発言－台湾の地位を軽視</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3169190?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3169190?display=1</guid>
+      <pubDate>Sat, 19 Dec 2026 08:03:01 +0900</pubDate>
+    </item>
+    <item>
+      <title>ベッセント財務長官､エヌビディア取締役会と協議-フアン氏復帰検討中</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3169192?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3169192?display=1</guid>
+      <pubDate>Sat, 19 Dec 2026 07:43:18 +0900</pubDate>
+    </item>
+    <item>
+      <title>フランス議会、27年予算案を採択－ルコルニュ内閣への不信任案否決</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3169193?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3169193?display=1</guid>
+      <pubDate>Sat, 19 Dec 2026 06:12:22 +0900</pubDate>
+    </item>
     <item>
       <title>EU、日本などの自動車部品に優遇措置案－対中政策の足並み条件</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3169151?display=1</link>
@@ -60,6 +78,12 @@
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3169111?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3169111?display=1</guid>
       <pubDate>Fri, 18 Dec 2026 23:55:22 +0900</pubDate>
+    </item>
+    <item>
+      <title>ルビオ氏、28年米大統領選への立候補見送りに傾く－バンス氏出馬なら</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3169159?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3169159?display=1</guid>
+      <pubDate>Fri, 18 Dec 2026 23:52:40 +0900</pubDate>
     </item>
     <item>
       <title>北海道東方沖でM7.2地震、別海町で震度5強－後発地震に警戒呼びかけ</title>
@@ -282,30 +306,6 @@
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3165904?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3165904?display=1</guid>
       <pubDate>Fri, 18 Dec 2026 03:50:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>【欧州市況】独短期債売られる、ECB利上げ観測拡大－株は大幅反発</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3165952?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3165952?display=1</guid>
-      <pubDate>Fri, 18 Dec 2026 03:33:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>米国の人口増加率、過去最低を更新－トランプ政権の移民制限が響く</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3165907?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3165907?display=1</guid>
-      <pubDate>Fri, 18 Dec 2026 03:09:32 +0900</pubDate>
-    </item>
-    <item>
-      <title>ラトニック長官、AI半導体の対中流出巡る批判に猛反論－上院公聴会</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3165897?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3165897?display=1</guid>
-      <pubDate>Fri, 18 Dec 2026 02:54:09 +0900</pubDate>
-    </item>
-    <item>
-      <title>メルクとモデルナのがんワクチン、膀胱がんでも有望な初期結果</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3165876?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3165876?display=1</guid>
-      <pubDate>Fri, 18 Dec 2026 01:51:12 +0900</pubDate>
     </item>
   </channel>
 </rss>
