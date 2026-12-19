@@ -5,8 +5,14 @@
     <link>https://newsdig.tbs.co.jp/list/withbloomberg/news/bloomberg</link>
     <description>TBS NEWS DIG「TBS CROSS DIG with Bloomberg」で配信中のブルームバーグ日本語版記事の見出し（非公式フィード）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 16:24:53 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 22:28:03 +0900</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>台湾企業の資金調達ブームに暗雲－AI投資への懸念と株安が逆風</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3169689?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3169689?display=1</guid>
+      <pubDate>Sat, 19 Dec 2026 14:41:40 +0900</pubDate>
+    </item>
     <item>
       <title>バイナンス63億ドル流出の裏側、北朝鮮ハッカーが偽装企業で社員勧誘</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3169601?display=1</link>
@@ -14,10 +20,22 @@
       <pubDate>Sat, 19 Dec 2026 13:40:00 +0900</pubDate>
     </item>
     <item>
+      <title>少子化の要因は一人っ子増加ではなく“出生ゼロ”　〜求められる「結婚対策」と「第1子への支援」〜</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3154281?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3154281?display=1</guid>
+      <pubDate>Sat, 19 Dec 2026 13:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>アマゾン、米原発の小型炉12基建設計画に出資へ－AI電力確保</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3169504?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3169504?display=1</guid>
       <pubDate>Sat, 19 Dec 2026 11:28:33 +0900</pubDate>
+    </item>
+    <item>
+      <title>日経平均株価はやがて最高値更新へ １年で72,000円回復の見通し</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3152232?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3152232?display=1</guid>
+      <pubDate>Sat, 19 Dec 2026 11:00:00 +0900</pubDate>
     </item>
     <item>
       <title>海外投資家が「新しいインド」に注目、AI以外の成長機会を模索</title>
@@ -36,6 +54,12 @@
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3169507?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3169507?display=1</guid>
       <pubDate>Sat, 19 Dec 2026 09:31:23 +0900</pubDate>
+    </item>
+    <item>
+      <title>米国の気候変動対策、政権交代でも復活困難なワケ　条約脱退と民主党の「距離感」</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3160806?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3160806?display=1</guid>
+      <pubDate>Sat, 19 Dec 2026 08:30:00 +0900</pubDate>
     </item>
     <item>
       <title>トランプ氏、在韓米軍の撤退を警告－対韓貿易赤字巡り合意なければ</title>
@@ -282,30 +306,6 @@
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3165991?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3165991?display=1</guid>
       <pubDate>Fri, 18 Dec 2026 08:42:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>AI関連の起債ブーム、27年にピークも－モルガン・スタンレー</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3166093?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3166093?display=1</guid>
-      <pubDate>Fri, 18 Dec 2026 08:38:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>世界の原油海上輸入、11月に過去最高－中東からの供給回復が寄与</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3166098?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3166098?display=1</guid>
-      <pubDate>Fri, 18 Dec 2026 08:35:04 +0900</pubDate>
-    </item>
-    <item>
-      <title>ナイキ、売上高また予想下回る－競技用スポーツ分野にも不振拡大</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3165953?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3165953?display=1</guid>
-      <pubDate>Fri, 18 Dec 2026 08:19:52 +0900</pubDate>
-    </item>
-    <item>
-      <title>米軍、キューバでの軍事作戦の可能性に備え計画策定－CNN</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3165992?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3165992?display=1</guid>
-      <pubDate>Fri, 18 Dec 2026 08:10:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
