@@ -5,8 +5,14 @@
     <link>https://newsdig.tbs.co.jp/list/withbloomberg/news/bloomberg</link>
     <description>TBS NEWS DIG「TBS CROSS DIG with Bloomberg」で配信中のブルームバーグ日本語版記事の見出し（非公式フィード）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 02:47:22 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:48:46 +0900</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>日本、ウクライナに35億ドルの追加財政支援へ－ゼレンスキー氏表明</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3169882?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3169882?display=1</guid>
+      <pubDate>Sat, 19 Dec 2026 20:34:29 +0900</pubDate>
+    </item>
     <item>
       <title>台湾企業の資金調達ブームに暗雲－AI投資への懸念と株安が逆風</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3169689?display=1</link>
@@ -300,12 +306,6 @@
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3166345?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3166345?display=1</guid>
       <pubDate>Fri, 18 Dec 2026 09:09:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>消費者物価3カ月連続伸び拡大、エネルギー上昇－日銀利上げ路線後押し</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3165991?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3165991?display=1</guid>
-      <pubDate>Fri, 18 Dec 2026 08:42:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
