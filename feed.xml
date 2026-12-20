@@ -5,13 +5,25 @@
     <link>https://newsdig.tbs.co.jp/list/withbloomberg/news/bloomberg</link>
     <description>TBS NEWS DIG「TBS CROSS DIG with Bloomberg」で配信中のブルームバーグ日本語版記事の見出し（非公式フィード）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 04:44:22 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:00:19 +0900</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>｢アベンジャーズ」と「デューン｣、ダブルヒットで北米映画界に新記録</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3170627?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3170627?display=1</guid>
+      <pubDate>Mon, 21 Dec 2026 04:50:43 +0900</pubDate>
+    </item>
     <item>
       <title>トランプ氏「レームダック」で年越しへ、身内からの反発で求心力低下</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3170624?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3170624?display=1</guid>
       <pubDate>Mon, 21 Dec 2026 03:42:18 +0900</pubDate>
+    </item>
+    <item>
+      <title>ルビオ氏、2028年大統領選で共和党候補の勝算を悲観視－ポリティコ</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3170623?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3170623?display=1</guid>
+      <pubDate>Mon, 21 Dec 2026 02:12:00 +0900</pubDate>
     </item>
     <item>
       <title>「AIなど要らない」と富豪ウォルトン氏、巨額投資の優先順位に疑問</title>
@@ -294,18 +306,6 @@
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3168533?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3168533?display=1</guid>
       <pubDate>Fri, 18 Dec 2026 17:12:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>高市政権、原子力潜水艦の導入を27年度めどに結論－安保3文書を決定</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3168534?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3168534?display=1</guid>
-      <pubDate>Fri, 18 Dec 2026 16:29:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>豪データセンター投資に逆風、ブラックストーン出資先が新規制に警鐘</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3168135?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3168135?display=1</guid>
-      <pubDate>Fri, 18 Dec 2026 16:16:36 +0900</pubDate>
     </item>
   </channel>
 </rss>
