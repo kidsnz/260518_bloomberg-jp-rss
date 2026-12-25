@@ -5,10 +5,22 @@
     <link>https://newsdig.tbs.co.jp/list/withbloomberg/news/bloomberg</link>
     <description>TBS NEWS DIG「TBS CROSS DIG with Bloomberg」で配信中のブルームバーグ日本語版記事の見出し（非公式フィード）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 16:51:42 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:25:00 +0900</lastBuildDate>
     <ttl>30</ttl>
     <item>
-      <title>マイナポータルで個人情報漏えいの可能性、9000人のマイナンバーなど</title>
+      <title>【年末年始の日本株展望】新年上昇スタート、米議会発足であく抜けも</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3185100?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3185100?display=1</guid>
+      <pubDate>Fri, 25 Dec 2026 15:48:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>防衛費は過去最大の約13.4兆円､関連産業支援に本腰-装備品工場取得も</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3185399?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3185399?display=1</guid>
+      <pubDate>Fri, 25 Dec 2026 15:38:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>マイナポータルで約30万人の個人情報漏えいか－不正アクセスで</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3184549?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3184549?display=1</guid>
       <pubDate>Fri, 25 Dec 2026 14:35:00 +0900</pubDate>
@@ -48,6 +60,12 @@
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3184149?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3184149?display=1</guid>
       <pubDate>Fri, 25 Dec 2026 12:51:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>赤沢経産相、自動車業界の連携・協業に前向き－サカナAIの開発支援も</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3183856?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3183856?display=1</guid>
+      <pubDate>Fri, 25 Dec 2026 12:27:00 +0900</pubDate>
     </item>
     <item>
       <title>「マンジャロの時代」に食べ放題人気、ロンドンで高級ビュッフェ拡大</title>
@@ -146,7 +164,7 @@
       <pubDate>Fri, 25 Dec 2026 03:42:14 +0900</pubDate>
     </item>
     <item>
-      <title>トランプ氏、半導体規制法案に近く署名とNBCに語る－拒否権行使せず</title>
+      <title>トランプ氏、半導体輸出規制強化法案に署名へ－中国は対抗措置警告</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3182764?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3182764?display=1</guid>
       <pubDate>Fri, 25 Dec 2026 03:14:00 +0900</pubDate>
@@ -288,24 +306,6 @@
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3180471?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3180471?display=1</guid>
       <pubDate>Thu, 24 Dec 2026 10:33:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>韓国SKグループ会長の崔氏、離婚訴訟で1140億円支払いへ－最高裁</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3180472?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3180472?display=1</guid>
-      <pubDate>Thu, 24 Dec 2026 10:31:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>米国が侵攻ならキューバ軍は抵抗も－民兵や軍用ドローンが脅威</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3181770?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3181770?display=1</guid>
-      <pubDate>Thu, 24 Dec 2026 10:27:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>エヌビディアとフアンCEOの法的リスクは？ 密輸疑惑や集団訴訟を解説</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3179936?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3179936?display=1</guid>
-      <pubDate>Thu, 24 Dec 2026 10:16:20 +0900</pubDate>
     </item>
   </channel>
 </rss>
