@@ -5,8 +5,14 @@
     <link>https://newsdig.tbs.co.jp/list/withbloomberg/news/bloomberg</link>
     <description>TBS NEWS DIG「TBS CROSS DIG with Bloomberg」で配信中のブルームバーグ日本語版記事の見出し（非公式フィード）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:25:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:44:10 +0900</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>フィンランド、今週ロシアのものとみられるミサイルを撃墜－大統領</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3185830?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3185830?display=1</guid>
+      <pubDate>Fri, 25 Dec 2026 20:17:11 +0900</pubDate>
+    </item>
     <item>
       <title>【年末年始の日本株展望】新年上昇スタート、米議会発足であく抜けも</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3185100?display=1</link>
@@ -300,12 +306,6 @@
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3180468?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3180468?display=1</guid>
       <pubDate>Thu, 24 Dec 2026 11:26:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>中国、米半導体輸出規制法案に報復警告－貿易休戦延長も緊張の恐れ</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3180471?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3180471?display=1</guid>
-      <pubDate>Thu, 24 Dec 2026 10:33:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
