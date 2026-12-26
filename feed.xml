@@ -5,8 +5,20 @@
     <link>https://newsdig.tbs.co.jp/list/withbloomberg/news/bloomberg</link>
     <description>TBS NEWS DIG「TBS CROSS DIG with Bloomberg」で配信中のブルームバーグ日本語版記事の見出し（非公式フィード）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 03:37:31 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 07:35:03 +0900</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>キューバ政権「揺らいでいる」、かつてなく孤立－ウォルツ米国連大使</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3186736?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3186736?display=1</guid>
+      <pubDate>Sun, 27 Dec 2026 04:45:36 +0900</pubDate>
+    </item>
+    <item>
+      <title>カナダ中銀、金融政策決定会合は毎回「ライブ」に－マックレム総裁</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3186731?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3186731?display=1</guid>
+      <pubDate>Sun, 27 Dec 2026 03:30:42 +0900</pubDate>
+    </item>
     <item>
       <title>仏ルノー、アルピーヌのEV「A390」2200台を緊急リコール－発火の恐れ</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3186727?display=1</link>
@@ -294,18 +306,6 @@
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3182734?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3182734?display=1</guid>
       <pubDate>Thu, 24 Dec 2026 23:59:10 +0900</pubDate>
-    </item>
-    <item>
-      <title>米ジャンク債市場に景気後退の警戒信号、格付けCCC級スプレッド拡大</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3182732?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3182732?display=1</guid>
-      <pubDate>Thu, 24 Dec 2026 23:52:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>ECB、次回会合で利上げ見送る公算大とギリシャ中銀総裁－ロイター</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3182731?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3182731?display=1</guid>
-      <pubDate>Thu, 24 Dec 2026 20:51:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
