@@ -5,8 +5,14 @@
     <link>https://newsdig.tbs.co.jp/list/withbloomberg/news/bloomberg</link>
     <description>TBS NEWS DIG「TBS CROSS DIG with Bloomberg」で配信中のブルームバーグ日本語版記事の見出し（非公式フィード）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:55:36 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 22:56:04 +0900</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>中国、2027年に太陽光発電とリチウム電池業界の生産能力を規制へ</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3186514?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3186514?display=1</guid>
+      <pubDate>Sat, 26 Dec 2026 14:55:56 +0900</pubDate>
+    </item>
     <item>
       <title>英国、国内免許を持たない賭博業者のスポーツスポンサー契約禁止へ</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3186255?display=1</link>
@@ -14,7 +20,7 @@
       <pubDate>Sat, 26 Dec 2026 12:27:10 +0900</pubDate>
     </item>
     <item>
-      <title>日本海側中心に27日にかけ大雪、JAL60便欠航－約4600人に影響</title>
+      <title>日本海側中心に27日まで大雪、JAL･ANA117便欠航－約8700人に影響</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3186257?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3186257?display=1</guid>
       <pubDate>Sat, 26 Dec 2026 12:21:08 +0900</pubDate>
@@ -38,6 +44,12 @@
       <pubDate>Sat, 26 Dec 2026 09:51:38 +0900</pubDate>
     </item>
     <item>
+      <title>日銀12月会合　またも浅田委員と佐藤委員が反対票</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3171236?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3171236?display=1</guid>
+      <pubDate>Sat, 26 Dec 2026 09:30:00 +0900</pubDate>
+    </item>
+    <item>
       <title>オアシス、ニチレイへのTOBを検討－経営権の取得が目的 (25日)</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3186260?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3186260?display=1</guid>
@@ -54,6 +66,12 @@
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3171218?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3171218?display=1</guid>
       <pubDate>Sat, 26 Dec 2026 08:30:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>住宅ローン返済額が大きい家計ほど投資も多いのか　月20万円以上返済世帯の所得と資産の実態</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3164148?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3164148?display=1</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 +0900</pubDate>
     </item>
     <item>
       <title>トリニダード・トバゴ、キューバとの外交関係格下げ－米国に同調</title>
@@ -288,24 +306,6 @@
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3182724?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3182724?display=1</guid>
       <pubDate>Thu, 24 Dec 2026 19:10:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>高市政権の官民投資、今後5年間で160兆円に―政府支出は38兆円</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3182625?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3182625?display=1</guid>
-      <pubDate>Thu, 24 Dec 2026 18:07:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>日銀、ブロックチェーン活用した「中銀マネー」の道筋示す－民間と歩調</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3182537?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3182537?display=1</guid>
-      <pubDate>Thu, 24 Dec 2026 18:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>日産に信用改善期待、トヨタ・ホンダと提携観測－保証コスト高止まり</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3182214?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3182214?display=1</guid>
-      <pubDate>Thu, 24 Dec 2026 14:17:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
