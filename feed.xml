@@ -5,8 +5,14 @@
     <link>https://newsdig.tbs.co.jp/list/withbloomberg/news/bloomberg</link>
     <description>TBS NEWS DIG「TBS CROSS DIG with Bloomberg」で配信中のブルームバーグ日本語版記事の見出し（非公式フィード）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 22:56:04 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 03:37:31 +0900</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>仏ルノー、アルピーヌのEV「A390」2200台を緊急リコール－発火の恐れ</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3186727?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3186727?display=1</guid>
+      <pubDate>Sun, 27 Dec 2026 00:05:17 +0900</pubDate>
+    </item>
     <item>
       <title>中国、2027年に太陽光発電とリチウム電池業界の生産能力を規制へ</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3186514?display=1</link>
@@ -32,7 +38,7 @@
       <pubDate>Sat, 26 Dec 2026 11:26:55 +0900</pubDate>
     </item>
     <item>
-      <title>キーウに弾道ミサイル攻撃、クリスマス休戦終了後－インフラが標的</title>
+      <title>ウクライナ首都キーウにミサイル攻撃、11人負傷－クリスマス停戦終了</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3186139?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3186139?display=1</guid>
       <pubDate>Sat, 26 Dec 2026 10:57:54 +0900</pubDate>
@@ -300,12 +306,6 @@
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3182731?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3182731?display=1</guid>
       <pubDate>Thu, 24 Dec 2026 20:51:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>原油続落、米国が対イラン追加攻撃見送り－ホルムズ海峡の輸送堅調</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3182724?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3182724?display=1</guid>
-      <pubDate>Thu, 24 Dec 2026 19:10:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
