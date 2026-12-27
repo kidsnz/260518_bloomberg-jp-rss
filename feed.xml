@@ -5,8 +5,20 @@
     <link>https://newsdig.tbs.co.jp/list/withbloomberg/news/bloomberg</link>
     <description>TBS NEWS DIG「TBS CROSS DIG with Bloomberg」で配信中のブルームバーグ日本語版記事の見出し（非公式フィード）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 01:26:42 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:51:50 +0900</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>「レイバン」展開の眼鏡最大手、加企業買収へ－北米小売り事業拡大</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3187431?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3187431?display=1</guid>
+      <pubDate>Mon, 28 Dec 2026 02:43:58 +0900</pubDate>
+    </item>
+    <item>
+      <title>キューバへの軍事介入、米共和党内でも慎重論－トランプ政権は圧力強化</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3187426?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3187426?display=1</guid>
+      <pubDate>Mon, 28 Dec 2026 01:40:09 +0900</pubDate>
+    </item>
     <item>
       <title>LAレイカーズをCATV大手が提訴、契約巡る対立が法廷闘争に発展</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3187419?display=1</link>
@@ -36,6 +48,12 @@
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3187402?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3187402?display=1</guid>
       <pubDate>Sun, 27 Dec 2026 16:11:59 +0900</pubDate>
+    </item>
+    <item>
+      <title>中国の決済口座にAI利用のサイバー攻撃、50社超が標的に－財新</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3187432?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3187432?display=1</guid>
+      <pubDate>Sun, 27 Dec 2026 13:01:23 +0900</pubDate>
     </item>
     <item>
       <title>SKハイニックス、次世代HBM量産を前倒し－サムスンと競争激化</title>
@@ -288,24 +306,6 @@
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3182798?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3182798?display=1</guid>
       <pubDate>Fri, 25 Dec 2026 08:01:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>トランプ氏、細部は自分の判断に委ねられている－半導体輸出規制法案</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3182799?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3182799?display=1</guid>
-      <pubDate>Fri, 25 Dec 2026 07:41:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>ウォール街、2027年の相場見通し大きく割れる－波乱続きの1年を経て</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3182853?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3182853?display=1</guid>
-      <pubDate>Fri, 25 Dec 2026 07:17:58 +0900</pubDate>
-    </item>
-    <item>
-      <title>トランプ氏、キューバ軍事行動の必要性「数週間以内に判断」－NBC</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3182782?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3182782?display=1</guid>
-      <pubDate>Fri, 25 Dec 2026 05:24:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
