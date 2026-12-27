@@ -5,8 +5,14 @@
     <link>https://newsdig.tbs.co.jp/list/withbloomberg/news/bloomberg</link>
     <description>TBS NEWS DIG「TBS CROSS DIG with Bloomberg」で配信中のブルームバーグ日本語版記事の見出し（非公式フィード）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:10:45 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 18:08:43 +0900</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>SKハイニックス、次世代HBM量産を前倒し－サムスンと競争激化</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3187055?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3187055?display=1</guid>
+      <pubDate>Sun, 27 Dec 2026 12:13:22 +0900</pubDate>
+    </item>
     <item>
       <title>コインベースがハッキング被害、自社資金流出－入金処理の不具合悪用</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3186854?display=1</link>
@@ -38,6 +44,12 @@
       <pubDate>Sat, 26 Dec 2026 23:04:00 +0900</pubDate>
     </item>
     <item>
+      <title>Zoff運営のインタメス､情報流出の可能性-佐川急便への不正アクセスで</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3187056?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3187056?display=1</guid>
+      <pubDate>Sat, 26 Dec 2026 17:54:56 +0900</pubDate>
+    </item>
+    <item>
       <title>中国、2027年に太陽光発電とリチウム電池業界の生産能力を規制へ</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3186514?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3186514?display=1</guid>
@@ -62,7 +74,7 @@
       <pubDate>Sat, 26 Dec 2026 11:26:55 +0900</pubDate>
     </item>
     <item>
-      <title>ウクライナ首都キーウにミサイル攻撃、11人負傷－クリスマス停戦終了</title>
+      <title>ロシアがウクライナ攻撃を再開、キーウで死傷者－クリスマス停戦終了</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3186139?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3186139?display=1</guid>
       <pubDate>Sat, 26 Dec 2026 10:57:54 +0900</pubDate>
@@ -294,18 +306,6 @@
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3182751?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3182751?display=1</guid>
       <pubDate>Fri, 25 Dec 2026 02:02:46 +0900</pubDate>
-    </item>
-    <item>
-      <title>フロリダ州知事､ポスト・トランプ見据え始動－28年大統領選出馬観測</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3182752?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3182752?display=1</guid>
-      <pubDate>Fri, 25 Dec 2026 02:00:20 +0900</pubDate>
-    </item>
-    <item>
-      <title>【米国市況】株続伸、テック株の回復に勢い－円は一時162円台に下落</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3182765?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3182765?display=1</guid>
-      <pubDate>Fri, 25 Dec 2026 00:30:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
