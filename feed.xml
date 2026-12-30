@@ -5,8 +5,20 @@
     <link>https://newsdig.tbs.co.jp/list/withbloomberg/news/bloomberg</link>
     <description>TBS NEWS DIG「TBS CROSS DIG with Bloomberg」で配信中のブルームバーグ日本語版記事の見出し（非公式フィード）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 20:02:22 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:37:39 +0900</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>ローマ教皇レオ14世、米国とキューバに対話呼びかけ－空爆後初の発言</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3190873?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3190873?display=1</guid>
+      <pubDate>Thu, 31 Dec 2026 00:22:40 +0900</pubDate>
+    </item>
+    <item>
+      <title>金融ハブ直撃、AI使ったサイバー攻撃が信頼揺るがす－銀行は補償約束</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3190818?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3190818?display=1</guid>
+      <pubDate>Wed, 30 Dec 2026 17:31:00 +0900</pubDate>
+    </item>
     <item>
       <title>ファーウェイ、2026年売上高が過去最高の24.4兆円－AI投資を強化へ</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3190798?display=1</link>
@@ -20,7 +32,7 @@
       <pubDate>Wed, 30 Dec 2026 16:32:00 +0900</pubDate>
     </item>
     <item>
-      <title>不意打ち介入に警戒強める円相場、対ドル急伸で一時161円台接近場面</title>
+      <title>不意打ち介入に警戒強める円相場、対ドル急伸で一時161円台接近</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3190746?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3190746?display=1</guid>
       <pubDate>Wed, 30 Dec 2026 15:47:00 +0900</pubDate>
@@ -218,7 +230,7 @@
       <pubDate>Wed, 30 Dec 2026 01:46:27 +0900</pubDate>
     </item>
     <item>
-      <title>グーグルにハッカー侵入、AIモデル「Gemini」のコード盗む</title>
+      <title>グーグルAIのコード流出、サイバー兵器としての悪用に業界警戒</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3190124?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3190124?display=1</guid>
       <pubDate>Wed, 30 Dec 2026 00:52:08 +0900</pubDate>
@@ -294,18 +306,6 @@
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3189885?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3189885?display=1</guid>
       <pubDate>Tue, 29 Dec 2026 15:00:38 +0900</pubDate>
-    </item>
-    <item>
-      <title>サウジ・アルワリード王子の投資会社、シティやメタ株を一部売却</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3189812?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3189812?display=1</guid>
-      <pubDate>Tue, 29 Dec 2026 14:53:22 +0900</pubDate>
-    </item>
-    <item>
-      <title>ビル・ゲイツ氏、100億ドル超投じ新非営利団体設立－慈善活動拡大</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3189643?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3189643?display=1</guid>
-      <pubDate>Tue, 29 Dec 2026 13:34:23 +0900</pubDate>
     </item>
   </channel>
 </rss>
