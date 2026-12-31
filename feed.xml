@@ -5,10 +5,22 @@
     <link>https://newsdig.tbs.co.jp/list/withbloomberg/news/bloomberg</link>
     <description>TBS NEWS DIG「TBS CROSS DIG with Bloomberg」で配信中のブルームバーグ日本語版記事の見出し（非公式フィード）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:11:17 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:28:29 +0900</lastBuildDate>
     <ttl>30</ttl>
     <item>
-      <title>米新規失業保険申請、18万8000件と低水準－クリスマス含む週</title>
+      <title>トランプ氏、ウォーシュFRB議長の意見集約力に強い信頼－ハセット氏</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3191553?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3191553?display=1</guid>
+      <pubDate>Fri, 01 Jan 2027 01:06:09 +0900</pubDate>
+    </item>
+    <item>
+      <title>米株・国債が下落、中東情勢緊迫やテック先行き不安で－162円台後半</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3191554?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3191554?display=1</guid>
+      <pubDate>Fri, 01 Jan 2027 00:11:36 +0900</pubDate>
+    </item>
+    <item>
+      <title>米新規失業保険申請、クリスマス週も低水準－サイバー攻撃の影響続く</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3191541?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3191541?display=1</guid>
       <pubDate>Thu, 31 Dec 2026 22:49:01 +0900</pubDate>
@@ -18,6 +30,12 @@
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3191543?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3191543?display=1</guid>
       <pubDate>Thu, 31 Dec 2026 21:02:19 +0900</pubDate>
+    </item>
+    <item>
+      <title>イスラエルが安全保障閣議を開催へ、米国にイラン攻撃再開の動き</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3191549?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3191549?display=1</guid>
+      <pubDate>Thu, 31 Dec 2026 20:13:43 +0900</pubDate>
     </item>
     <item>
       <title>原油急伸、トランプ氏がイラン攻撃再開検討の報道で－ドル上昇</title>
@@ -30,6 +48,12 @@
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3191476?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3191476?display=1</guid>
       <pubDate>Thu, 31 Dec 2026 17:35:03 +0900</pubDate>
+    </item>
+    <item>
+      <title>金価格、2013年以来の大幅な年間下落へ－戦争と利上げ、AI株安が重し</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3191550?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3191550?display=1</guid>
+      <pubDate>Thu, 31 Dec 2026 17:18:10 +0900</pubDate>
     </item>
     <item>
       <title>中国製造業、3カ月連続で活動縮小－ハイテク分野も勢い鈍る</title>
@@ -282,30 +306,6 @@
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3190533?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3190533?display=1</guid>
       <pubDate>Wed, 30 Dec 2026 08:18:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>金正恩氏、米のキューバ攻撃非難－日本は地域安保の最大の脅威と主張</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3190187?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3190187?display=1</guid>
-      <pubDate>Wed, 30 Dec 2026 08:08:12 +0900</pubDate>
-    </item>
-    <item>
-      <title>円は対ドルで162円台後半、年内は横ばい圏の見方－債券ももみ合いへ</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3190188?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3190188?display=1</guid>
-      <pubDate>Wed, 30 Dec 2026 08:03:25 +0900</pubDate>
-    </item>
-    <item>
-      <title>日本株は反落へ、米ハイテク株安が重し－AI・半導体関連に売り</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3190189?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3190189?display=1</guid>
-      <pubDate>Wed, 30 Dec 2026 08:03:17 +0900</pubDate>
-    </item>
-    <item>
-      <title>米国のキューバ攻撃巡り国連で各国から非難－トランプ氏の孤立深まる</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3190165?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3190165?display=1</guid>
-      <pubDate>Wed, 30 Dec 2026 07:20:08 +0900</pubDate>
     </item>
   </channel>
 </rss>
