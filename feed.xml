@@ -5,8 +5,20 @@
     <link>https://newsdig.tbs.co.jp/list/withbloomberg/news/bloomberg</link>
     <description>TBS NEWS DIG「TBS CROSS DIG with Bloomberg」で配信中のブルームバーグ日本語版記事の見出し（非公式フィード）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 18:36:13 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:53:42 +0900</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>ECB、インフレ抑制はラガルド総裁後任の課題に－追加利上げの可能性</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3192448?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3192448?display=1</guid>
+      <pubDate>Fri, 01 Jan 2027 18:46:46 +0900</pubDate>
+    </item>
+    <item>
+      <title>フランス、身分証明書の行政サイト停止－サイバー攻撃で情報流出恐れ</title>
+      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3192471?display=1</link>
+      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3192471?display=1</guid>
+      <pubDate>Fri, 01 Jan 2027 17:36:19 +0900</pubDate>
+    </item>
     <item>
       <title>悪天候でJALとANAで65便欠航、関東では強風でJR在来線が運転見合わせ</title>
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3192400?display=1</link>
@@ -294,18 +306,6 @@
       <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3190651?display=1</link>
       <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3190651?display=1</guid>
       <pubDate>Wed, 30 Dec 2026 13:57:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>ブラジル公的債務は31年にGDP比92%へ、財政目標達成でも膨張－国庫局</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3190654?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3190654?display=1</guid>
-      <pubDate>Wed, 30 Dec 2026 13:19:09 +0900</pubDate>
-    </item>
-    <item>
-      <title>AIブーム変調懸念、韓国メモリー2社の株価直撃－KOSPIも10～12月急落</title>
-      <link>https://newsdig.tbs.co.jp/articles/withbloomberg/3190652?display=1</link>
-      <guid isPermaLink="true">https://newsdig.tbs.co.jp/articles/withbloomberg/3190652?display=1</guid>
-      <pubDate>Wed, 30 Dec 2026 13:14:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
